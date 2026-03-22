@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Write the Store Order – Quick Exercise</title>
+  <link rel="stylesheetody>
+  <header>
+    <h1>Write the Store Order</h1>
+    <p class="subtitle">Can your team out‑order the machine?</p>
+  </header>
+
+  <main>
+    <section id="scenario" class="card">
+      <h2>Store Scenario</h2>
+      <ul class="scenario-grid">
+        <li><span>Yesterday's POS sales</span><strong>84 cases</strong></li>
+        <li><span>Backroom inventory</span><strong>62 cases</strong></li>
+        <li><span>Shelf capacity</span><strong>28 cases</strong></li>
+        <li><span>Shipment arriving tomorrow</span><strong>26 cases</strong></li>
+        <li><span>Promo in 3 days</span><strong>BOGO 50%</strong></li>
+        <li><span>Digital orders trending</span><strong>+18% WoW</strong></li>
+        <li><span>Weekend weather forecast</span><strong>90°+ all weekend</strong></li>
+        <li><span>Competitor brand</span><strong>Out of stock locally</strong></li>
+        <li><span>Dairy aisle display capacity</span><strong>36 cases</strong></li>
+      </ul>
+    </section>
+
+    <section id="controls" class="card">
+      <h2>Facilitator Controls</h2>
+      <div class="controls-row">
+        <label for="groupCount"># of groups</label>
+        <input type="number" id="groupCount" min="1" max="25" value="10" />
+        <button id="buildGroups">Build/Reset Groups</button>
+      </div>
+      <div class="controls-row">
+        <label for="roundSeconds">Answer time (sec)</label>
+        <input type="number" id="roundSeconds" min="10" max="600" value="60" />
+        <button id="startRound">Start Round</button>
+        <button id="stopRound" class="secondary">Stop</button>
+        <span id="timer" class="timer">01:00</span>
+      </div>
+      <div class="controls-row">
+        <button id="revealAnswer" class="primary">Reveal Machine Order</button>
+        <span id="answer" class="answer hidden">96 cases</span>
+      </div>
+    </section>
+
+    <section id="groups" class="card">
+      <h2>Group Inputs</h2>
+      <p>Ask each group to enter a team name and their order (cases). Works well with 3–5 people per group; good for up to 50 people.</p>
+      <div id="groupGrid" class="group-grid"></div>
+    </section>
+
+    <section id="leaderboard" class="card">
+      <h2>Leaderboard</h2>
+      <ol id="leaderboardList"></ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Facilitator tip: project this page; have one navigator type while groups call out results.</p>
+  </footer>
+
+  config.js</script>
+  script.js</script>
+</body>
+</html>
