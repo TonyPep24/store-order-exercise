@@ -1,0 +1,1 @@
+window.EXERCISE_CONFIG={correctAnswer:96,maxGroups:25};
